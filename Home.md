@@ -19,7 +19,7 @@
 [0]: ../wiki/Nametag
 [1]: ../wiki/Bell
 [2]: ../wiki/Blackstone
-[3]: ../wiki/Chiseled_polished_blackstone
-[4]: ../wiki/Polished_blackstone
-[5]: ../wiki/Polished_blackstone_bricks
+[3]: ../wiki/Chiseled-polished-blackstone
+[4]: ../wiki/Polished-blackstone
+[5]: ../wiki/Polished-blackstone-bricks
 [6]: ../wiki/Leather
