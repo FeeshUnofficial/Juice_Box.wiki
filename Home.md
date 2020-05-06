@@ -22,3 +22,4 @@
 [3]: ../wiki/Chiseled_polished_blackstone
 [4]: ../wiki/Polished_blackstone
 [5]: ../wiki/Polished_blackstone_bricks
+[6]: ../wiki/Leather
