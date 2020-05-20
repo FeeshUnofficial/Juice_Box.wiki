@@ -2,35 +2,41 @@
 
 ### Shapeless crafting:
 * [Nametag][0]
+* [Gunpowder][1]
+* [Lily pad][2]
 
 ### Shaped crafting:
-* [Bell][1]
-* [Blackstone][2]
-* [Chiseled polished blackstone][3]
-* [Polished blackstone][4]
-* [Polished blackstone bricks][5]
-* [Stone brick stairs][6]
-* [Saddle][7]
-* [Iron horse armor][8]
-* [Gold horse armor][9]
-* [Diamond horse armor][10]
+* [Bell][3]
+* [Blackstone][4]
+* [Chiseled polished blackstone][5]
+* [Polished blackstone][6]
+* [Polished blackstone bricks][7]
+* [Stone brick stairs][8]
+* [Saddle][9]
+* [Iron horse armor][10]
+* [Gold horse armor][11]
+* [Diamond horse armor][12]
+* [Green dye][13]
 
 ### Smoking:
-* [Leather][11]
+* [Leather][14]
 
 ### Smelting:
-* [Stone stairs][12]
+* [Stone stairs][15]
 
 [0]: ../wiki/Nametag
-[1]: ../wiki/Bell
-[2]: ../wiki/Blackstone
-[3]: ../wiki/Chiseled-polished-blackstone
-[4]: ../wiki/Polished-blackstone
-[5]: ../wiki/Polished-blackstone-bricks
-[6]: ../wiki/Stone-brick-stairs
-[7]: ../wiki/Saddle
-[8]: ../wiki/Iron-horse-armor
-[9]: ../wiki/Gold-horse-armor
-[10]: ../wiki/Diamond-horse-armor
-[11]: ../wiki/Leather
-[12]: ../wiki/Stone-stairs
+[1]: ../wiki/Gunpowder
+[2]: ../wiki/Lily-pad
+[3]: ../wiki/Bell
+[4]: ../wiki/Blackstone
+[5]: ../wiki/Chiseled-polished-blackstone
+[6]: ../wiki/Polished-blackstone
+[7]: ../wiki/Polished-blackstone-bricks
+[8]: ../wiki/Stone-brick-stairs
+[9]: ../wiki/Saddle
+[10]: ../wiki/Iron-horse-armor
+[11]: ../wiki/Gold-horse-armor
+[12]: ../wiki/Diamond-horse-armor
+[13]: ../wiki/Green-dye
+[14]: ../wiki/Leather
+[15]: ../wiki/Stone-stairs
